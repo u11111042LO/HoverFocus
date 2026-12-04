@@ -1,0 +1,11 @@
+# macOS Finder metadata
+.DS_Store
+
+# Local build output
+build/
+
+# Swift/Xcode local state
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
